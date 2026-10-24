@@ -1,3 +1,5 @@
+日本語 | [English](Following-Upstream-English)
+
 # 本家Nimbalystへの追従
 
 v0.81.7-ja.3の固定upstreamは`e14ddf383a8dbb40e511fc2c2ea50273d08e3579`です。[本家nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst)の現在の最新版を取り込み済みという意味ではありません。このページの初版時点では、新しい追従はまだ開始していません。

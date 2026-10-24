@@ -1,3 +1,5 @@
+日本語 | [English](Display-Language-English)
+
 # 表示言語の設定
 
 アプリ設定を開き、「アプリ」内の「詳細設定」で表示言語を選択します。英語表示の場合はApplication Settings → Advancedです。選択肢は日本語、英語、システム設定です。

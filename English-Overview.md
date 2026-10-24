@@ -1,4 +1,8 @@
-# Nimbalyst — Unofficial Japanese Edition
+[日本語](Home) | [English](Home-English)
+
+# English documentation entry
+
+Full English articles are available from [English Home](Home-English), including separate user, developer, and project guides. Every article links to its Japanese counterpart. This existing overview remains available as a release-specific summary; the full articles provide the detailed procedures and verification scope.
 
 This is an independent Japanese-language fork of Nimbalyst desktop v0.81.7. It is not affiliated with, endorsed by, or supported by Nimbalyst, Inc. Workspace editing, agents, trackers, and collaboration originate upstream; this fork adds Japanese UI resources and host integration, along with distribution-specific Windows changes.
 
@@ -16,16 +20,16 @@ Email authentication uses the official Nimbalyst service and a nonce-protected l
 
 ## Source, builds, and verified scope
 
-The release is pinned to upstream `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`, not the latest official main. Published source commit: `0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`. Use Node.js 24 or later and the repository-pinned pnpm 12.9.1 with pnpm-lock.yaml. See [Building from source](Building-from-Source).
+The release is pinned to upstream `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`, not the latest official main. Published source commit: `0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`. Use Node.js 24 or later and the repository-pinned pnpm 12.9.1 with pnpm-lock.yaml. See [Building from source](Building-from-Source-English).
 
 Translation resources have 27 namespaces and 14,579 keys per language. Matching resources do not prove complete runtime translation coverage. R11's 925 related tests and production email-authentication/installation checks are historical evidence. R12 passed 38-workspace typecheck and 34 related tests; its rebuilt Package24 was checked for language switching, restart persistence, selected Wiki dialogs, import-failure handling, and shutdown. Final-package NSIS execution and production sign-in were not repeated.
 
-Four known Windows fixture failures remain failures, including two sandbox symlink cases that fail before rejection behavior can be exercised. Post-release CI and iOS tests also failed and are not described as fixed in this initial Wiki. Google sign-in, some recovery paths, all-user effective ACL access, all screens and DPI combinations, and non-Windows native operation remain outside completed verification. See [Testing](Testing-and-Verification) and [Limitations](Compatibility-and-Limitations).
+Four known Windows fixture failures remain failures, including two sandbox symlink cases that fail before rejection behavior can be exercised. Post-release CI and iOS tests also failed and are not described as fixed in this initial Wiki. Google sign-in, some recovery paths, all-user effective ACL access, all screens and DPI combinations, and non-Windows native operation remain outside completed verification. See [Testing](Testing-and-Verification-English) and [Limitations](Compatibility-and-Limitations-English).
 
 ## Documentation and license
 
-Japanese guides: [Getting started](Getting-Started), [Windows installation](Windows-Installation), [Display language](Display-Language), [Authentication](Account-and-Authentication), [Troubleshooting](Troubleshooting), [Localization architecture](Localization-Architecture), and [Following upstream](Following-Upstream).
+English guides: [Getting started](Getting-Started-English), [Windows installation](Windows-Installation-English), [Display language](Display-Language-English), [Authentication](Account-and-Authentication-English), [Troubleshooting](Troubleshooting-English), [Localization architecture](Localization-Architecture-English), and [Following upstream](Following-Upstream-English). Corresponding Japanese guides are listed on [Japanese Home](Home).
 
-The [MIT License](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/LICENSE) and original `Copyright (c) 2024-2026 Nimbalyst Inc.` are retained. Third-party components retain their own licenses and notices, included under resources/legal in Windows packages. See [License and attribution](License-and-Attribution).
+The [MIT License](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/LICENSE) and original `Copyright (c) 2024-2026 Nimbalyst Inc.` are retained. Third-party components retain their own licenses and notices, included under resources/legal in Windows packages. See [License and attribution](License-and-Attribution-English).
 
-[Source repository](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial) · [Upstream](https://github.com/nimbalyst/nimbalyst) · [Home](Home)
+[Source repository](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial) · [Upstream](https://github.com/nimbalyst/nimbalyst) · [English Home](Home-English)

@@ -1,3 +1,5 @@
+日本語 | [English](Building-from-Source-English)
+
 # ソースからのビルド
 
 この手順はv0.81.7-ja.3のソースとスクリプトを対象とします。追従後の版ではpackage.jsonとlockfileを再確認してください。公開済みnpm CLIが、このフォークの全機能を含むことを意味しません。

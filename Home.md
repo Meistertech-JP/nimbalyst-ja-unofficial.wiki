@@ -1,3 +1,5 @@
+日本語 | [English](Home-English)
+
 # Nimbalyst日本語版（非公式）Wiki
 
 NimbalystのデスクトップUIを日本語で利用するための、非公式フォークの利用・開発資料です。Nimbalyst, Inc.の公式製品ではなく、同社による承認・サポートを受けていません。
@@ -31,4 +33,5 @@ NimbalystのデスクトップUIを日本語で利用するための、非公式
 
 - [開発履歴](Development-History)
 - [ライセンスと謝辞](License-and-Attribution)
-- [English Overview](English-Overview)
+- [English Home](Home-English)
+- [English Overview（旧入口）](English-Overview)

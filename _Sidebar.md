@@ -1,6 +1,8 @@
+## 日本語
+
 [Home](Home)
 
-### 利用する
+### 利用者向け
 
 - [はじめに](Getting-Started)
 - [Windowsへの導入と更新](Windows-Installation)
@@ -9,7 +11,7 @@
 - [トラブルシューティング](Troubleshooting)
 - [対応環境と制限事項](Compatibility-and-Limitations)
 
-### 開発する
+### 開発者向け
 
 - [日本語化アーキテクチャ](Localization-Architecture)
 - [ソースからのビルド](Building-from-Source)
@@ -21,4 +23,30 @@
 
 - [開発履歴](Development-History)
 - [ライセンスと謝辞](License-and-Attribution)
-- [English Overview](English-Overview)
+
+## English
+
+[Home](Home-English)
+
+### User Guide
+
+- [Getting started](Getting-Started-English)
+- [Windows installation and updates](Windows-Installation-English)
+- [Display language](Display-Language-English)
+- [Account and authentication](Account-and-Authentication-English)
+- [Troubleshooting](Troubleshooting-English)
+- [Compatibility and limitations](Compatibility-and-Limitations-English)
+
+### Developer Guide
+
+- [Localization architecture](Localization-Architecture-English)
+- [Building from source](Building-from-Source-English)
+- [Testing and verification](Testing-and-Verification-English)
+- [Following upstream](Following-Upstream-English)
+- [Translation and contributing](Translation-and-Contributing-English)
+
+### Project
+
+- [Development history](Development-History-English)
+- [License and attribution](License-and-Attribution-English)
+- [English overview entry](English-Overview)

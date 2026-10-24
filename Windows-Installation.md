@@ -1,3 +1,5 @@
+日本語 | [English](Windows-Installation-English)
+
 # Windowsへの導入と更新
 
 対象はWindows x64です。v0.81.7-ja.3は未署名の正式リリースで、Preview・Betaではありません。公式Nimbalystとの同時利用はサポートしません。

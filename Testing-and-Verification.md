@@ -1,3 +1,5 @@
+日本語 | [English](Testing-and-Verification-English)
+
 # テストと品質検証
 
 確認日は2026年10月24日、対象はv0.81.7-ja.3、公開コミット`0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`です。静的検査、単体試験、開発用E2E、製品GUI、実認証はそれぞれ別の証拠です。

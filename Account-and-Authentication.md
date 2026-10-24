@@ -1,3 +1,5 @@
+日本語 | [English](Account-and-Authentication-English)
+
 # アカウント認証
 
 Nimbalystアカウントは正規のNimbalystサービスを利用します。このフォークが別の認証サーバーやアカウントを提供するわけではありません。Nimbalystへのログインと、Claude・Codex・Grokなど個々のエージェントの認証は別です。

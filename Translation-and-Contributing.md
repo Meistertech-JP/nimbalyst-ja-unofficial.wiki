@@ -1,3 +1,5 @@
+日本語 | [English](Translation-and-Contributing-English)
+
 # 翻訳と開発への参加
 
 このフォークの表示・Windows配布に関する報告は[Issues](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/issues)へ、変更案は[Pull Requests](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/pulls)へ送ります。本家への問い合わせやPRと、このフォークへの報告を区別してください。

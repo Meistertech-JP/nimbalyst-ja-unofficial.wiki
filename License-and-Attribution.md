@@ -1,3 +1,5 @@
+日本語 | [English](License-and-Attribution-English)
+
 # ライセンスと謝辞
 
 ソースは[MIT License](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/LICENSE)で提供します。本家の著作権表示`Copyright (c) 2024-2026 Nimbalyst Inc.`とライセンス本文を保持しています。複製・改変・再配布では同ライセンスの条件に従い、著作権表示と許諾文を含めてください。保証の否認もライセンス本文に定められています。

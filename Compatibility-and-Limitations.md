@@ -1,3 +1,5 @@
+日本語 | [English](Compatibility-and-Limitations-English)
+
 # 対応環境と制限事項
 
 このページはv0.81.7-ja.3の公開内容を対象とします。Windows x64向けの未署名正式版です。すべてのWindowsバージョン・DPI・セキュリティ製品・端末構成を試験した結果ではありません。

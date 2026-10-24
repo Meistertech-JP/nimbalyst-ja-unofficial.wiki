@@ -1,3 +1,5 @@
+日本語 | [English](Localization-Architecture-English)
+
 # 日本語化アーキテクチャ
 
 対象ソースは[v0.81.7-ja.3](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/v0.81.7-ja.3)です。公開mainは`0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`、パッケージの製品コードは`bb7a7b2af7ef60f7df2d92157f45ca09e32a960e`です。両者の差分はRelease Notesです。

@@ -1,3 +1,5 @@
+日本語 | [English](Troubleshooting-English)
+
 # トラブルシューティング
 
 対象はv0.81.7-ja.3です。原因の候補は診断の出発点であり、すべての環境で確認された不具合ではありません。
@@ -20,7 +22,7 @@
 
 確認：同じReleaseの同じファイル名を比較しているか確認する。
 
-対処：実行・展開せず、公式のこのフォークのReleaseから再取得する。不一致が続く場合はファイル名と値を記録してIssueへ報告する。
+対処：実行・展開せず、[本フォークのReleases](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases)から再取得する。不一致が続く場合はファイル名と値を記録してIssueへ報告する。
 
 ## アプリが起動しない
 
