@@ -2,6 +2,12 @@
 
 # Testing and Verification
 
+## v0.82.1-ja.1
+
+The [release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1) and SHA256SUMS.txt identify source and distributions. Verification covers 38 workspace typechecks, seven initial-load budgets and resource consistency across 27 namespaces with 14,608 keys per language. docs-ui measures 89,138 of its 92,000 gzip-byte limit.
+
+The ordinary Windows build's EXE, ASAR and Workers match the native-tested product byte for byte; the only rebuilt payload difference is the license JSON generation timestamp. The final NSIS also passed installation, all 1,911 payload hashes and ordinary uninstall. Physical restoration, hashes and CRC checks passed for 9,643 source files and 1,911 Windows ZIP files. Authentication, language and upgrade observations apply through that matching product code. Linux/iOS commit identities and counts appear in the development-commit table below; CI was not run on the identical final documentation/declaration commit SHA.
+
 Static checks, unit tests, development E2E tests, product GUI checks and live authentication cover different behavior. Matching resource counts and successful builds do not establish complete UI or authentication coverage.
 
 ## Published stable v0.81.7-ja.3

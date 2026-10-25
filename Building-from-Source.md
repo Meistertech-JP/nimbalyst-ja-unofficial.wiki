@@ -2,7 +2,7 @@
 
 # ソースからのビルド
 
-この手順はv0.81.7-ja.3のソースとスクリプトを対象とします。追従後の版ではpackage.jsonとlockfileを再確認してください。公開済みnpm CLIが、このフォークの全機能を含むことを意味しません。
+この手順はv0.82.1-ja.1のソースとスクリプトを対象とします。追従後の版ではpackage.jsonとlockfileを再確認してください。公開済みnpm CLIが、このフォークの全機能を含むことを意味しません。
 
 ## 取得と依存関係
 
@@ -11,7 +11,7 @@ Node.js 24以降、pnpm 12以降を使用します。`packageManager`は`pnpm@12
 ```powershell
 git clone https://github.com/Meistertech-JP/nimbalyst-ja-unofficial.git
 Set-Location nimbalyst-ja-unofficial
-git switch --detach v0.81.7-ja.3
+git switch --detach v0.82.1-ja.1
 corepack pnpm install --frozen-lockfile
 corepack pnpm --filter @nimbalyst/i18n run build
 corepack pnpm run build:workspace-deps
@@ -51,7 +51,7 @@ corepack pnpm --dir packages/electron exec electron-builder --win nsis zip --x64
 
 ## 配布前の検査
 
-ASARのファイル人口・payloadとintegrity block、展開版とZIPの全ファイル、Workerの配置を確認します。SQLiteなどのNativeモジュールはElectronのABIに対応している必要があります。v0.81.7-ja.3の検査対象はElectron 43.7.0・ABI 148でした。システムNodeで読み込めた結果だけでElectronの互換性を判定しません。
+ASARのファイル人口・payloadとintegrity block、展開版とZIPの全ファイル、Workerの配置を確認します。SQLiteなどのNativeモジュールはElectronのABIに対応している必要があります。v0.82.1-ja.1の検査対象はElectron 43.7.0・ABI 148でした。システムNodeで読み込めた結果だけでElectronの互換性を判定しません。
 
 PEの製品名・版・識別子、公式更新feedの不在、`resources/legal`のLICENSEと第三者通知を確認します。製品コードコミットと公開用文書コミットの差分、ソースZIPの全ファイルハッシュと復元結果、配布物SHA-256を記録します。
 

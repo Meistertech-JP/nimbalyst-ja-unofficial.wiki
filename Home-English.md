@@ -4,11 +4,11 @@
 
 User and developer documentation for an unofficial fork that adds Japanese display to the Nimbalyst desktop UI. This is not an official product of Nimbalyst, Inc. and is not endorsed or supported by the company.
 
-The current stable release is **v0.81.7-ja.3**. It provides an unsigned NSIS installer and portable ZIP for Windows x64. The display language can be set to Japanese or English and persists after restarting. This does not automatically translate user documents or responses from external services.
+The current stable release is **v0.82.1-ja.1**. It provides an unsigned NSIS installer and portable ZIP for Windows x64. The display language can be set to Japanese or English and persists after restarting. This does not automatically translate user documents or responses from external services.
 
-- [Downloads and changes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.3)
+- [Downloads and changes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1)
 - [Source code and README](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial)
-- [MIT License](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/LICENSE)
+- [MIT License](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.82.1-ja.1/LICENSE)
 
 This Wiki is documentation hosted on GitHub. It is separate from the application's Local Wiki and Team Wiki features.
 

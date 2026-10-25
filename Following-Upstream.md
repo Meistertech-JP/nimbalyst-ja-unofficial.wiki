@@ -2,7 +2,7 @@
 
 # 本家Nimbalystへの追従
 
-公開正式版v0.81.7-ja.3の固定upstreamは`e14ddf383a8dbb40e511fc2c2ea50273d08e3579`です。[開発ブランチ](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/codex/r14-release-candidate-0821)には本家v0.82.1の固定コミット[`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037)を取り込んでいます。開発ブランチの更新と正式配布版の公開は別です。本家の最新mainを常に取り込む構成ではありません。
+v0.82.1-ja.1は本家v0.82.1の固定コミット[`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037)を基準とします。以前のv0.81.7-ja.3の基準は`e14ddf383a8dbb40e511fc2c2ea50273d08e3579`でした。本家の最新mainを常に取り込む構成ではありません。
 
 ## 作業の基準を固定する
 

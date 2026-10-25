@@ -20,6 +20,6 @@ Changes include Japanese text in About, settings, tutorials and authentication n
 
 The [release notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md) distinguish authentication and installation checks on an earlier product build from checks on the rebuilt final distribution. See [Testing and Verification](Testing-and-Verification-English) for post-release CI failures and development-branch corrections.
 
-## Development branch
+## v0.82.1-ja.1
 
-Source incorporating the [fixed upstream v0.82.1 commit](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037) is being verified on the [development branch](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/codex/r14-release-candidate-0821). The current stable distribution remains v0.81.7-ja.3.
+This [Windows stable release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1) uses the [fixed upstream v0.82.1 commit](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037). Changes include Japanese text for new features, language-aware completion-menu and session-reference accessibility labels, and suppression of the development debugging port in packaged startup. Production email sign-in, language persistence, upgrade, clean installation and ordinary uninstall were checked in the ordinary product build.

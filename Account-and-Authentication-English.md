@@ -2,6 +2,10 @@
 
 # Account and Authentication
 
+## v0.82.1-ja.1
+
+Production email sign-in was checked in the ordinary Windows product build, including a same-PC localhost callback, encrypted storage, authenticated restart, ordinary sign-out and a signed-out restart. Contract tests cover nonce mismatch and replay rejection; live account callbacks were not modified or replayed. Google sign-in, special recovery paths, server-side session revocation and effective NTFS access from other accounts remain unverified.
+
 Nimbalyst accounts use the official Nimbalyst service. This fork does not provide a separate authentication server or account system. Signing in to Nimbalyst is separate from authenticating individual agents such as Claude, Codex, or Grok.
 
 ## Email authentication
@@ -19,11 +23,11 @@ The callback is `http://127.0.0.1:<port>/auth/callback`. It has an instance-spec
 
 On Windows, credentials are stored encrypted, and the implementation reflects the signed-in state only after storage succeeds. If encrypted storage fails, it reports an error rather than falling back to plaintext storage. To avoid races between local credentials and logout state, stale asynchronous update responses are prevented from restoring the state.
 
-The v0.81.7-ja.3 release notes record production email authentication, encrypted storage, account restoration after restart, ordinary logout and the signed-out state in an earlier ordinary product build. The final distribution reuses those observations after checking that authentication code is unchanged. This is distinct from repeating sign-in with the final distribution itself.
+Live authentication was checked in the ordinary product build. Applying those observations to rebuilt distributions requires matching EXE, ASAR and Worker contents. Earlier versions retain their own verification scope in their release notes.
 
 Removing local information during logout is different from invalidating service-side sessions, covering every token-refresh path, or deleting an account. Service-side invalidation is not guaranteed. Google authentication and some Stytch recovery paths are unverified.
 
-Observed permissions on credential and SQLite-related files do not establish effective NTFS access for every user and group. See the [published release notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md) and [Testing and Verification](Testing-and-Verification-English) for the scope.
+Observed permissions on credential and SQLite-related files do not establish effective NTFS access for every user and group. See the [release notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1) and [Testing and Verification](Testing-and-Verification-English) for the scope.
 
 ## Relationship with the official edition
 

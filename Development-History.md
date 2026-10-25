@@ -20,6 +20,6 @@ About・設定・チュートリアル・認証通知などの日本語表示、
 
 認証・インストールを確認した先行製品ビルドと、再生成した最終配布ビルドの検証範囲は[リリースノート](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md)に記録しています。公開後のCI失敗と開発ブランチでの対応は[テストと品質検証](Testing-and-Verification)を参照してください。
 
-## 開発ブランチ
+## v0.82.1-ja.1
 
-[本家v0.82.1の固定コミット](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037)を取り込んだソースは、[開発ブランチ](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/codex/r14-release-candidate-0821)で検証しています。現在の正式配布版は引き続きv0.81.7-ja.3です。
+[本家v0.82.1の固定コミット](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037)を基にした[Windows正式版](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1)です。新機能の日本語表示、候補メニューとセッション参照のアクセシビリティ表示、製品起動時の開発用デバッグポート抑制を含みます。通常製品ビルドで本番メール認証、言語保持、旧版からの更新、新規導入と通常アンインストールを確認しています。

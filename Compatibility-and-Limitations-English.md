@@ -2,7 +2,13 @@
 
 # Compatibility and Limitations
 
-This page describes the published v0.81.7-ja.3 release, an unsigned stable release for Windows x64. It does not represent testing across every Windows version, DPI setting, security product, or machine configuration.
+## v0.82.1-ja.1
+
+This unsigned stable release targets Windows x64 and is based on upstream v0.82.1 commit `583ae0244dae266667be579733d6c571fd74e037`. Its identifiers, storage paths, manual-update policy and localhost authentication follow the table below.
+
+The ordinary product build was checked for language persistence, production email sign-in, encrypted-state restoration, local sign-out, clean installation, upgrade from v0.81.7-ja.3 and ordinary uninstall. Resources contain 27 namespaces and 14,608 keys per language. Complete runtime coverage of 653 dynamic candidates, 382 unresolved scopes and every screen remains unverified, as do Google sign-in, special recovery paths, server-side revocation, effective NTFS access, external screen readers and all DPI/device configurations.
+
+Verification does not cover every Windows version, DPI setting, security product or machine configuration.
 
 ## Separation from the official edition
 
@@ -18,7 +24,7 @@ This page describes the published v0.81.7-ja.3 release, an unsigned stable relea
 
 Separation does not guarantee compatibility with simultaneous use of the official edition. Running both editions alongside each other is not supported. This edition is configured not to move or delete existing official-edition data. Non-authentication `nimbalyst://` links may open in the application already registered for that protocol.
 
-## Verified scope
+## Historical v0.81.7-ja.3 observations
 
 The v0.81.7-ja.3 verification record distinguishes an earlier product build used for authentication and installation from the final distribution. The earlier build was tested for production email authentication, encrypted storage, account restoration, ordinary logout and NSIS upgrade/uninstall. The final distribution was checked for startup, Japanese/English switching and restart persistence, local Wiki creation, renaming and destination display, load-failure notifications with the screen preserved, and normal shutdown. NSIS and production authentication were not repeated with the final package. See the [release notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md).
 
@@ -26,7 +32,7 @@ Google authentication, some Stytch recovery paths, service-side session invalida
 
 ## Translation and platforms
 
-Matching 14,579 keys in each language across 27 namespaces is not proof that translation is complete on every screen. The static audit's 651 dynamic candidates and 382 candidates with undetermined translation scope have not received complete runtime verification. Their counting scope differs from the historical counts of 119 and 370; these are not counts of missing keys or defects.
+Matching 14,608 keys per language across 27 namespaces does not prove complete translation on every screen. The 653 dynamic candidates and 382 unresolved scopes are not missing-key or defect counts.
 
 English may remain in user documents, external-service responses, technical identifiers, existing notifications, and older collaboration data. The disabled administrator-installation option in NSIS has an English note. Complete display verification covering unvisited screens, tooltips, accessibility labels, and Browser/Embed hosts has not been performed.
 

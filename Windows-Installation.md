@@ -2,20 +2,19 @@
 
 # Windowsへの導入と更新
 
-対象はWindows x64です。v0.81.7-ja.3は未署名の正式リリースで、Preview・Betaではありません。公式Nimbalystとの同時利用はサポートしません。
+## v0.82.1-ja.1
+
+[正式Release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1)からWindows x64用NSIS、ポータブルZIP、ソースZIP、SHA256SUMS.txtを取得します。ファイル名はReleaseの添付一覧に従ってください。未署名です。導入・照合・保存先・手動更新・削除の操作は以下の手順と共通です。
+
+v0.81.7-ja.3からの更新で英語設定、プロジェクト、テスト文書、SQLiteバックエンドの保持を確認しました。文書SHA-256は一致し、新規・更新の両インストールで通常アンインストール後もテストデータが残りました。関連付けは検査対象12項目で事前状態に戻っています。全レジストリの比較や旧版へのダウングレード互換性は確認していません。
+
+対象はWindows x64です。v0.82.1-ja.1は未署名の正式リリースです。公式Nimbalystとの同時利用はサポートしません。
 
 ## ダウンロードと照合
 
-[対象Release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.3)には次のファイルがあります。
+[対象Release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1)の添付一覧から、NSISインストーラー、WindowsポータブルZIP、対応ソースZIP、SHA256SUMS.txtを取得してください。
 
-| ファイル | 用途 |
-| --- | --- |
-| `nimbalyst-0.81.7-ja.3-windows-x64-setup.exe` | NSISインストーラー |
-| `nimbalyst-0.81.7-ja.3-windows-x64-portable.zip` | 展開して使うWindows版 |
-| `nimbalyst-0.81.7-ja.3-source.zip` | 対応するソース |
-| `SHA256SUMS.txt` | 上記3ファイルのSHA-256 |
-
-公開Releaseのファイル名を使ってください。ソース内の古い説明には、日本語のローカルビルド名が残っています。ReleaseのASCII名は公開時に整えた名称です。
+ファイル名とハッシュは同じReleaseの添付一覧とSHA256SUMS.txtで照合します。
 
 PowerShellでダウンロードしたファイルのフルパスを指定します。
 
@@ -51,6 +50,6 @@ ZIP版は旧ディレクトリへ上書きせず、新しいディレクトリ�
 
 インストーラー版の削除はWindowsのアプリ一覧で本版を選択します。アンインストーラーは現在の配置が所有する登録・ショートカットを対象とし、ユーザーデータを保持する構成です。ZIP版は正常終了後に展開先を削除できます。文書・認証情報・設定の削除とは区別してください。
 
-v0.81.7-ja.3では、先行する通常製品ビルドで更新インストール・起動・通常アンインストールを確認しています。最終配布ビルドでは再生成後の起動・言語・フォーム表示を確認しましたが、NSIS実行と本番認証は再実施していません。[テストと品質検証](Testing-and-Verification)に検証範囲を記載しています。
+v0.82.1-ja.1は、製品コードが一致する通常ビルドで本番認証・言語切替・旧版更新を確認し、再生成NSISでも新規インストール・全ペイロードのハッシュ照合・通常アンインストールを確認しています。[テストと品質検証](Testing-and-Verification)に検証範囲を記載しています。
 
 次の操作は[表示言語](Display-Language)と[アカウント認証](Account-and-Authentication)へ、問題がある場合は[トラブルシューティング](Troubleshooting)と[制限事項](Compatibility-and-Limitations)へ進んでください。

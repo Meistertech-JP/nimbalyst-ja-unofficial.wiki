@@ -2,7 +2,7 @@
 
 # Troubleshooting
 
-This page applies to v0.81.7-ja.3. Possible causes below are starting points for diagnosis, not defects confirmed in every environment.
+This page applies to v0.82.1-ja.1. Possible causes below are starting points for diagnosis, not defects confirmed in every environment.
 
 ## Windows warns about an unsigned application
 

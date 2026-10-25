@@ -2,20 +2,19 @@
 
 # Windows Installation and Updates
 
-This distribution targets Windows x64. v0.81.7-ja.3 is an unsigned stable release, not a preview or beta. Running it alongside the official Nimbalyst application is not supported.
+## v0.82.1-ja.1
+
+Obtain the Windows x64 NSIS installer, portable ZIP, source ZIP and SHA256SUMS.txt from the [stable release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1). Use the filenames listed in its assets. The application and installer are unsigned. The verification, installation, storage, manual-update and removal procedures below also apply.
+
+Upgrade from v0.81.7-ja.3 retained the English setting, project, test document and SQLite backend. The document SHA-256 was unchanged. Ordinary uninstall retained test data after both fresh and upgraded installations; the 12 sampled association entries returned to their prior state. This was not a whole-registry comparison or a test of downgrade compatibility.
+
+This distribution targets Windows x64. v0.82.1-ja.1 is an unsigned stable release. Running it alongside the official Nimbalyst application is not supported.
 
 ## Downloading and verifying files
 
-The [release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.3) contains these files:
+Obtain the NSIS installer, Windows portable ZIP, matching source ZIP and SHA256SUMS.txt from the [release assets](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1).
 
-| File | Purpose |
-| --- | --- |
-| `nimbalyst-0.81.7-ja.3-windows-x64-setup.exe` | NSIS installer |
-| `nimbalyst-0.81.7-ja.3-windows-x64-portable.zip` | Windows edition run from an extracted directory |
-| `nimbalyst-0.81.7-ja.3-source.zip` | Corresponding source |
-| `SHA256SUMS.txt` | SHA-256 values for the three files above |
-
-Use the filenames shown in the published release. Older descriptions in the source still contain Japanese local-build filenames. The release's ASCII filenames were standardized for publication.
+Compare filenames and hashes against the asset list and SHA256SUMS.txt from the same release.
 
 In PowerShell, specify the full path of the downloaded file.
 
@@ -51,6 +50,6 @@ For the ZIP edition, extract the full contents into a new directory rather than 
 
 To remove the installer edition, select this edition in Windows's app list. The uninstaller is configured to remove registrations and shortcuts owned by the current installation while preserving user data. For the ZIP edition, its extracted directory can be deleted after normal shutdown. Distinguish application removal from deletion of documents, credentials, and settings.
 
-For v0.81.7-ja.3, upgrade installation, startup and ordinary uninstallation were observed in an earlier ordinary product build. The final distribution was checked for startup, languages and form display after regeneration, but its NSIS installer and production authentication were not rerun. [Testing and Verification](Testing-and-Verification-English) describes the scope.
+For v0.82.1-ja.1, production authentication, language switching and upgrade were checked in an ordinary build with matching product code. The rebuilt NSIS also passed clean installation, verification of every payload hash and ordinary uninstall. [Testing and Verification](Testing-and-Verification-English) describes the scope.
 
 Continue to [Display Language](Display-Language-English) and [Account and Authentication](Account-and-Authentication-English). For problems, see [Troubleshooting](Troubleshooting-English) and [Compatibility and Limitations](Compatibility-and-Limitations-English).

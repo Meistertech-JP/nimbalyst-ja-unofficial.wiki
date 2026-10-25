@@ -2,7 +2,7 @@
 
 # Building from Source
 
-These instructions apply to the source and scripts at v0.81.7-ja.3. Check `package.json` and the lockfile again for later upstream-following versions. The published npm CLI does not necessarily include every feature of this fork.
+These instructions apply to the source and scripts at v0.82.1-ja.1. Check `package.json` and the lockfile again for later upstream-following versions. The published npm CLI does not necessarily include every feature of this fork.
 
 ## Obtaining the source and dependencies
 
@@ -11,7 +11,7 @@ Use Node.js 24 or later and pnpm 12 or later. `packageManager` specifies `pnpm@1
 ```powershell
 git clone https://github.com/Meistertech-JP/nimbalyst-ja-unofficial.git
 Set-Location nimbalyst-ja-unofficial
-git switch --detach v0.81.7-ja.3
+git switch --detach v0.82.1-ja.1
 corepack pnpm install --frozen-lockfile
 corepack pnpm --filter @nimbalyst/i18n run build
 corepack pnpm run build:workspace-deps
@@ -51,7 +51,7 @@ A local build without signing credentials is unsigned. To explicitly allow an un
 
 ## Checks before distribution
 
-Check the ASAR file population, payload and integrity block, every file in the unpacked application and ZIP, and Worker placement. Native modules such as SQLite must match Electron's ABI. Verification for v0.81.7-ja.3 used Electron 43.7.0 and ABI 148. Loading a module under the system Node.js alone does not establish Electron compatibility.
+Check the ASAR file population, payload and integrity block, every file in the unpacked application and ZIP, and Worker placement. Native modules such as SQLite must match Electron's ABI. Verification for v0.82.1-ja.1 used Electron 43.7.0 and ABI 148. Loading a module under the system Node.js alone does not establish Electron compatibility.
 
 Check PE product names, versions and identifiers, the absence of an official update feed, and the LICENSE and third-party notices in `resources/legal`. Record the difference between the product-code commit and the publication-documentation commit, hashes and restoration results for every source ZIP file, and distribution SHA-256 values.
 

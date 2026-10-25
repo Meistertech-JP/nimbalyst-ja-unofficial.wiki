@@ -2,7 +2,7 @@
 
 # Following Upstream Nimbalyst
 
-Published stable v0.81.7-ja.3 is pinned to upstream `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`. The [development branch](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/codex/r14-release-candidate-0821) incorporates fixed upstream v0.82.1 commit [`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037). Updating a development branch is separate from publishing a stable distribution. The fork does not automatically track the latest upstream main.
+v0.82.1-ja.1 is based on fixed upstream v0.82.1 commit [`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037). The preceding v0.81.7-ja.3 used `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`. The fork does not automatically track the latest upstream main.
 
 ## Establishing a fixed starting point
 
