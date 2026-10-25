@@ -51,6 +51,6 @@ For the ZIP edition, extract the full contents into a new directory rather than 
 
 To remove the installer edition, select this edition in Windows's app list. The uninstaller is configured to remove registrations and shortcuts owned by the current installation while preserving user data. For the ZIP edition, its extracted directory can be deleted after normal shutdown. Distinguish application removal from deletion of documents, credentials, and settings.
 
-R11 directly verified upgrade installation, startup, and normal uninstallation. The final distribution, Package24, was checked for startup, languages, and form display after regeneration, but its NSIS installer and production authentication were not rerun. [Testing and Verification](Testing-and-Verification-English) describes the evidence scope.
+For v0.81.7-ja.3, upgrade installation, startup and ordinary uninstallation were observed in an earlier ordinary product build. The final distribution was checked for startup, languages and form display after regeneration, but its NSIS installer and production authentication were not rerun. [Testing and Verification](Testing-and-Verification-English) describes the scope.
 
 Continue to [Display Language](Display-Language-English) and [Account and Authentication](Account-and-Authentication-English). For problems, see [Troubleshooting](Troubleshooting-English) and [Compatibility and Limitations](Compatibility-and-Limitations-English).

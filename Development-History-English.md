@@ -1,33 +1,25 @@
 [日本語](Development-History) | English
 
-# Development history
+# Development History
 
-This history summarizes public tags and verification records. Historical work identifiers are not Release numbers. Published source and distribution files are distinguished from intermediate test packages.
+Each release and tag identifies its source and available distributions.
 
-## Initial localization and preservation (R1–R4)
+## v0.81.7-ja.1
 
-Starting from v0.71.2, Japanese display was connected to Electron menus and settings and common Runtime UI. The work introduced `uiLanguage` and shared resources, then extended coverage to file management, sessions, trackers, dialogs, and other areas. Localization was subsequently preserved for v0.81.7, and the uncommitted implementation and tests were preserved and audited. Not every intermediate package was distributed as a stable release.
+The first [source-only prerelease](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.1) included Japanese desktop UI, display-language settings, distinct Windows identifiers, disabled official updates and localhost authentication. No Windows binaries were provided.
 
-## Source-only publication (R5)
+## v0.81.7-ja.2
 
-[v0.81.7-ja.1](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.1) was published as a source-only Prerelease. Windows binaries were not distributed merely because they had been generated: installation and authentication verification were incomplete. The edition uses distinct identifiers, disables official updates, and uses localhost authentication.
+The next [source-only prerelease](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.2) incorporated changes through upstream commit `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`. It included Local Wiki static export and language selection, plus protection against backup collisions.
 
-## Upstream integration and the next source edition (R6–R8)
+## v0.81.7-ja.3
 
-Changes through fixed upstream commit `e14ddf383a8dbb40e511fc2c2ea50273d08e3579` were integrated, and new features, i18n resources, and lazy-loaded Wiki functionality were verified. [v0.81.7-ja.2](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.2) was also source-only. It includes Local Wiki static output and language selection, protection against backup collisions, and related changes.
+The [Windows x64 stable release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.3) was published on October 24, 2026. It provides unsigned NSIS and portable ZIP distributions, matching source and SHA256SUMS. The tag points to `0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`.
 
-## Windows product builds and host verification (R9–R11)
+Changes include Japanese text in About, settings, tutorials and authentication notices; Windows Worker placement and resource checks; encrypted credential storage; and protection against logout races. Create and rename forms load on demand, and import failures remain inside the dialog. Independent editor roots follow display-language changes.
 
-Remaining English in About, settings, tutorials, authentication notifications, and other product screens was investigated; Japanese connections and regression tests were added. Worker placement, format, and resource checks were established to address SQLite Worker behavior affected by external Node.js module settings or installation layout. Development Electron results and packaged-application results were treated separately.
+The [release notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md) distinguish authentication and installation checks on an earlier product build from checks on the rebuilt final distribution. See [Testing and Verification](Testing-and-Verification-English) for post-release CI failures and development-branch corrections.
 
-R11 Package21 verified Japanese/English switching and persistence after restart, update installation and uninstall, production email authentication, encrypted storage, restoration of the account display, and normal logout in a normal Windows product build. The related 88 files and 925 tests belong to this verification stage.
+## Development branch
 
-## Initial-load budget and publication (R12)
-
-During stable-release preparation, docs-ui reached 92,295 gzip bytes, exceeding its 92,000-byte limit. The increase was not attributed unconditionally to the documentation changes between R11 and R12. Initial dependency boundaries were investigated, and create/rename forms and destination dependencies were moved to on-demand loading.
-
-An error boundary that preserves the workspace after a load failure, translation of the empty-editor prompt, and a language-snapshot issue in independent React roots were also addressed. Final docs-ui size was 89,138 bytes. Typechecking across 38 workspaces and 34 related tests were run. Package24 was rebuilt and checked for Japanese/English GUI display, forms, failure notifications, and normal exit.
-
-On October 24, 2026, [v0.81.7-ja.3](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.3) was published as an unsigned stable Release for Windows x64. It provides NSIS, portable ZIP, matching source ZIP, and SHA256SUMS. The published commit is `0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`.
-
-Post-release CI and iOS test failures are documented separately under [testing and verification](Testing-and-Verification-English). Historical successes do not imply that post-release CI passed. See the [Release Notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md) for version-specific details and unverified scope.
+Source incorporating the [fixed upstream v0.82.1 commit](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037) is being verified on the [development branch](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/codex/r14-release-candidate-0821). The current stable distribution remains v0.81.7-ja.3.

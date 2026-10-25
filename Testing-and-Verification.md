@@ -2,56 +2,42 @@
 
 # テストと品質検証
 
-確認日は2026年10月24日、対象はv0.81.7-ja.3、公開コミット`0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`です。静的検査、単体試験、開発用E2E、製品GUI、実認証はそれぞれ別の証拠です。
+静的検査、単体試験、開発用E2E、製品GUI、実認証は異なる範囲を検証します。キー数の一致やビルド成功だけでは、全画面の表示や認証の実動作を保証できません。
 
-## 公開版の検証母集団
+## 公開正式版 v0.81.7-ja.3
 
-| 検査 | 結果と範囲 |
+対象コミットは[`0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/commit/0871b7872bb9d043ff07acfaf62a3deb0eb6aef2)です。[リリースノート](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md)に製品ビルドと検証範囲を記録しています。
+
+- 38ワークスペースの型検査と、容量修正・遅延フォーム・言語追従に関する34テストが成功しています。
+- 翻訳リソースは27名前空間、英日各14,579キーです。キー・補間の整合と静的に解決できる参照を検査しています。
+- 最終配布ビルドでは日英切替・再起動後保持、ローカルWikiのフォーム、ロード失敗時の通知と画面保持、正常終了を確認しています。
+- 本番メール認証・暗号化保存・復元・ログアウトとNSIS更新・アンインストールは、認証コードが同じ先行製品ビルドの検証結果を利用しています。最終配布物そのもので再試験した結果ではありません。
+
+動的翻訳候補651件とスコープ未確定382件は完全な実行時確認を終えていません。これらは不具合や欠落キーの件数ではありません。
+
+## 公開後CIと開発ブランチ
+
+公開版の[Linux CI](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40069697146)と[iOS試験](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40069697221)には失敗記録があります。[Androidビルド](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40069697158)は成功していますが、Android実機の動作確認ではありません。
+
+公開後の修正を含む開発コミット[`ae08d2235bab5e9c832c0ae32631bb3a94544704`](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/commit/ae08d2235bab5e9c832c0ae32631bb3a94544704)について、2026年10月25日に次を確認しています。
+
+| 環境 | 結果 |
 | --- | --- |
-| R11関連単体試験 | 88個の重複しないファイル・925テスト成功。過去の製品検証記録 |
-| R12関連単体試験 | 7ファイル・34テスト成功。容量修正、ダイアログ失敗処理、開いたエディターの言語追従など |
-| R12型検査 | 38 workspace成功 |
-| i18n静的検査 | 27名前空間・英日各14,579キー。parity、空日本語、補間、静的に解決可能な参照欠落なし |
-| 必須scripts | 158件中156成功・2失敗。下記Windows環境依存試験 |
-| sandbox image試験 | 17件中15成功・2失敗。fixture作成時のEPERM |
-| Package24 | ASAR 1,021ファイル、ZIP 1,911ファイルの対応とNative ABI・Worker・PE・LICENSE・公式更新無効化を確認 |
+| [Linux CI](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40151947723) | Test Files: 2,320成功・7スキップ・0失敗。Tests: 19,130成功・30スキップ・0失敗 |
+| [iOS試験](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40151947722) | 527実行・6スキップ・0失敗 |
 
-925と34を単純に足して新しい検証母集団とはしません。全体suiteの全件成功や全製品の固定英語0件は判定していません。静的動的候補651件とスコープ未確定382件も、不具合の件数ではありません。
+開発ブランチの成功は、公開タグの失敗記録を書き換えるものではありません。新しいWindows配布物の公開も意味しません。iOSのページ離脱・置換・読み込み完了試験を含むソースはリンク先から参照できます。
 
-## 製品GUIと実認証
+## Windows環境依存試験
 
-R11では専用プロファイルで本番メール認証、IPv4 localhost callback、暗号化保存、再起動後のアカウント表示復元、通常ログアウトと未認証状態の保持を確認しました。NSISによる更新インストール・起動・通常アンインストール、監査対象の関連付けと既存設定の維持も確認しています。
+固定upstreamとの同一Windows環境での比較で、CLIとsandboxの3種類のsymlink fixture作成EPERM、およびcommit-hook試験の`/bin/sh`不在ENOENTを確認しています。fixture作成で停止した試験は、symlink拒否処理そのものを検証できていません。テストは保持しています。
 
-R12は製品コード`bb7a7b2af7ef60f7df2d92157f45ca09e32a960e`からPackage24を再生成しました。日英切替、両言語での再起動保持、開いたエディターの入力案内、ローカルWikiの作成・名前変更・宛先フォーム、キャンセルと再表示、チャンクを遮断した場合の日本語エラー・閉じた後のsidebar保持、正常終了を確認しました。R12では最終NSISの実行、本番認証、remote team共有を再実行していません。認証コードがR11から不変であることを確認し、その履歴証拠を再利用しています。
+Linuxでの成功とWindowsでの未検証範囲は区別します。未検証であることは、不具合や脆弱性を確認したことを意味しません。
 
-## Windows環境依存4試験
+## 検証方法
 
-1. 公開CLI fixtureのsymlink作成がEPERM。
-2. commit hookの試験で`/bin/sh`を起動できずENOENT。
-3. sandboxのsymlinkファイル拒否試験でfixture作成がEPERM。
-4. sandboxのsymlink祖先ディレクトリ拒否試験でfixture作成がEPERM。
+型検査・関連単体試験・リソース監査に加え、初期読み込み依存を変更する場合は全7エントリの容量を同じgzip条件で測定します。docs-uiは公開版で92,295から89,138 gzip bytesへ削減し、92,000の上限を維持しました。遅延フォームは表示・キャンセル・再表示とロード失敗時の動作も検査します。
 
-固定upstreamを同じWindowsホストで比較したR5・R8の証拠と、失敗位置・原因が一致しています。後者2件は拒否処理を試す前に止まるため、sandboxの拒否動作自体を検証できたとは扱いません。テスト削除・skip・期待値の緩和で成功に変更していません。
+Windows配布物はASAR、Worker、Native ABI、PE情報、ライセンス、全ZIPファイルのハッシュと復元を検査します。実機結果を別の成果物へ適用する場合は、ソース・設定・バイナリの対応を確認します。全画面・全DPI・外部スクリーンリーダー・全認証経路を確認したとは扱いません。
 
-R12では通常pushの前段・容量・型検査を実行し、未到達の検査を個別実行しました。4件だけに限定した承認で公開pushを例外実行しています。今後のpushの一般的な免除ではなく、以下の公開後CI失敗とも別です。
-
-## 公開後のGitHub Actions
-
-対象コミットの現在の状態は[Actions一覧](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions?query=branch%3Amain)から参照できます。2026年10月24日に確認した結果は次のとおりです。
-
-| 実行 | 結果 |
-| --- | --- |
-| [Android Build](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40069697158) | success |
-| [CI](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40069697146) | failure |
-| [iOS Transcript Tests](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40069697221) | failure |
-| [Build and Release Electron App](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/40069696574) | skipped |
-
-公開後のCIとiOSの失敗は、このWiki初版の時点では未修正です。Windowsの4件へ含めて説明しません。Androidのビルド成功はAndroid実機検証の代わりではありません。
-
-## 回帰判定の手順
-
-実ログでファイル名・テスト名・エラーを固定し、同じ環境と依存条件で固定upstreamと比較します。差分がないファイルでも、呼び出し先や設定の変更で回帰することがあるため、それだけで本家由来と断定しません。修正は失敗を再現するテストを保ち、REDからGREENを記録します。
-
-バンドル容量は同じビルド・gzip条件で全7エントリを測ります。R12のdocs-uiは92,295から89,138 bytesとなり、上限92,000を維持しました。容量だけで画面の動作を保証しないため、遅延フォームも製品GUIで確認します。
-
-[制限事項](Compatibility-and-Limitations)・[ビルド](Building-from-Source)・[本家への追従](Following-Upstream)。
+[制限事項](Compatibility-and-Limitations) · [ビルド](Building-from-Source) · [本家への追従](Following-Upstream)

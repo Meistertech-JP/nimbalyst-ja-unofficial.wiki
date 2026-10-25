@@ -2,7 +2,7 @@
 
 # Following Upstream Nimbalyst
 
-The fixed upstream commit for v0.81.7-ja.3 is `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`. This does not mean that the current latest version of [upstream nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst) has been incorporated. No new upstream integration had begun when the initial version of this page was written.
+Published stable v0.81.7-ja.3 is pinned to upstream `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`. The [development branch](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/codex/r14-release-candidate-0821) incorporates fixed upstream v0.82.1 commit [`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037). Updating a development branch is separate from publishing a stable distribution. The fork does not automatically track the latest upstream main.
 
 ## Establishing a fixed starting point
 
@@ -38,4 +38,4 @@ Verify related unit tests, resource consistency, missing references, sizes for a
 
 Generate a source-candidate ZIP from the final commit and verify every file's hash, the file population, and restoration. Preserve distributions together with their corresponding commits. Development-branch verification and publication of a stable release are separate decisions.
 
-First determine the causes of the [post-publication CI failures](Testing-and-Verification-English) and whether they are regressions; do not begin upstream integration with unresolved new regressions. See also [Localization Architecture](Localization-Architecture-English), [Building from Source](Building-from-Source-English), and [Translation and Contributing](Translation-and-Contributing-English).
+[Verification results](Testing-and-Verification-English) distinguish the published tag from development commits. See also [Localization Architecture](Localization-Architecture-English), [Building from Source](Building-from-Source-English), and [Translation and Contributing](Translation-and-Contributing-English).

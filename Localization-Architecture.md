@@ -2,7 +2,7 @@
 
 # 日本語化アーキテクチャ
 
-対象ソースは[v0.81.7-ja.3](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/v0.81.7-ja.3)です。公開mainは`0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`、パッケージの製品コードは`bb7a7b2af7ef60f7df2d92157f45ca09e32a960e`です。両者の差分はRelease Notesです。
+対象ソースは[v0.81.7-ja.3](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/v0.81.7-ja.3)です。タグのコミットは`0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`、パッケージの製品コードは`bb7a7b2af7ef60f7df2d92157f45ca09e32a960e`です。両者の差分はRelease Notesです。
 
 ## 共通資源とホストの責務
 
@@ -27,7 +27,7 @@ Rendererの[UiLanguageProvider](https://github.com/Meistertech-JP/nimbalyst-ja-u
 
 タブ内のエディターは別の`createRoot`で描画される場合があり、親ReactツリーのContextを自動継承しません。[createTranslatedRoot](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/packages/electron/src/renderer/components/TabContent/translatedRoot.tsx)は、そのルートを`I18nextProvider`で包みます。
 
-R12では、react-i18next 17の`useTranslation().i18n`が持つ言語スナップショットを独立ルートへ渡すと、設定を変えても開いたエディターの入力案内が古い言語に残ることを実GUIで確認しました。`TabContent`は`useContext(I18nContext)`からライブのインスタンスを取得する形へ変更しました。単純なProviderテストだけでなく、ホストから独立ルートを生成して言語変更する回帰テストでRED/GREENを確認しています。
+react-i18next 17の`useTranslation().i18n`が持つ言語スナップショットを独立ルートへ渡すと、設定を変えても開いたエディターの入力案内が古い言語に残る場合があります。v0.81.7-ja.3の`TabContent`は`useContext(I18nContext)`からライブのインスタンスを取得します。独立ルートを生成して言語を変更する回帰テストで、この動作を検査しています。
 
 ## docs-uiの必要時ロード
 

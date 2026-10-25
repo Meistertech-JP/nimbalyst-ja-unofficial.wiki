@@ -8,7 +8,7 @@ Open application settings and select the display language under Advanced in the 
 
 The persisted `uiLanguage` value is one of `system`, `en`, or `ja`. With `system`, a system locale beginning with `ja` selects Japanese; other locales select English. This setting does not provide translations for every other language.
 
-Supported screens and the Application Menu update after a change. The setting is saved and applied on the next launch. The R12 distribution build was verified for switching in both directions, updating input guidance in an open editor, and persistence after restart in both languages.
+Supported screens and the application menu update after a change. The setting is saved and applied on the next launch. The v0.81.7-ja.3 distribution build was checked for switching in both directions, updating input guidance in an open editor, and persistence after restart in both languages.
 
 The same live i18n instance is also passed to independent React roots. See [Localization Architecture](Localization-Architecture-English) for the implementation.
 

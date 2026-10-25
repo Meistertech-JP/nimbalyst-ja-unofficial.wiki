@@ -20,7 +20,7 @@ Separation does not guarantee compatibility with simultaneous use of the officia
 
 ## Verified scope
 
-R11 verified production email authentication, encrypted storage, the account display after restart, normal logout, and NSIS upgrade installation and uninstallation. The regenerated R12 Package24 was checked for startup, Japanese/English switching and persistence after restart, local Wiki creation, renaming and destination display, notification and preservation of the screen after a load failure, and normal shutdown. This does not mean that NSIS and production authentication were rerun with the final package.
+The v0.81.7-ja.3 verification record distinguishes an earlier product build used for authentication and installation from the final distribution. The earlier build was tested for production email authentication, encrypted storage, account restoration, ordinary logout and NSIS upgrade/uninstall. The final distribution was checked for startup, Japanese/English switching and restart persistence, local Wiki creation, renaming and destination display, load-failure notifications with the screen preserved, and normal shutdown. NSIS and production authentication were not repeated with the final package. See the [release notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md).
 
 Google authentication, some Stytch recovery paths, service-side session invalidation, and NTFS effective access covering other users and groups are unverified. An unverified area is not a confirmed malfunction or vulnerability.
 

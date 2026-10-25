@@ -2,7 +2,7 @@
 
 # 本家Nimbalystへの追従
 
-v0.81.7-ja.3の固定upstreamは`e14ddf383a8dbb40e511fc2c2ea50273d08e3579`です。[本家nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst)の現在の最新版を取り込み済みという意味ではありません。このページの初版時点では、新しい追従はまだ開始していません。
+公開正式版v0.81.7-ja.3の固定upstreamは`e14ddf383a8dbb40e511fc2c2ea50273d08e3579`です。[開発ブランチ](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/codex/r14-release-candidate-0821)には本家v0.82.1の固定コミット[`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037)を取り込んでいます。開発ブランチの更新と正式配布版の公開は別です。本家の最新mainを常に取り込む構成ではありません。
 
 ## 作業の基準を固定する
 
@@ -38,4 +38,4 @@ v0.81.7-ja.3の固定upstreamは`e14ddf383a8dbb40e511fc2c2ea50273d08e3579`です
 
 ソース候補ZIPは最終コミットから生成し、全ファイルのhash・人口・復元を検証します。配布物は対応するコミットとともに保全します。開発ブランチの検証と正式Release公開は別の判断です。
 
-先に[公開後CI](Testing-and-Verification)の原因確定と非回帰判定を行い、未解決の新規回帰がある状態で追従を始めません。[アーキテクチャ](Localization-Architecture)・[ビルド](Building-from-Source)・[翻訳への参加](Translation-and-Contributing)も参照してください。
+[検証結果](Testing-and-Verification)には公開タグと開発コミットを分けて記録しています。[アーキテクチャ](Localization-Architecture)・[ビルド](Building-from-Source)・[翻訳への参加](Translation-and-Contributing)も参照してください。

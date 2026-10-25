@@ -2,7 +2,7 @@
 
 # Localization Architecture
 
-This page describes the source at [v0.81.7-ja.3](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/v0.81.7-ja.3). The published main commit is `0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`, and the packaged product code is `bb7a7b2af7ef60f7df2d92157f45ca09e32a960e`. The difference between them is the Release Notes.
+This page describes the source at [v0.81.7-ja.3](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/v0.81.7-ja.3). The tag points to commit `0871b7872bb9d043ff07acfaf62a3deb0eb6aef2`, and the packaged product code is `bb7a7b2af7ef60f7df2d92157f45ca09e32a960e`. The difference between them is the Release Notes.
 
 ## Shared resources and host responsibilities
 
@@ -27,7 +27,7 @@ Components obtain the display translation function `t` through `useTranslation`.
 
 Editors within tabs may render through a separate `createRoot`, which does not automatically inherit Context from the parent React tree. [createTranslatedRoot](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/packages/electron/src/renderer/components/TabContent/translatedRoot.tsx) wraps that root in `I18nextProvider`.
 
-During R12 product GUI verification, passing the language snapshot held by react-i18next 17's `useTranslation().i18n` to an independent root left the input guidance in an open editor in the previous language after the setting changed. `TabContent` was changed to obtain the live instance through `useContext(I18nContext)`. RED/GREEN was verified with a regression test that creates an independent root from a host and changes its language, rather than relying only on a simple Provider test.
+Passing the language snapshot held by react-i18next 17's `useTranslation().i18n` to an independent root can leave an open editor's input guidance in the previous language after a setting change. In v0.81.7-ja.3, `TabContent` obtains the live instance through `useContext(I18nContext)`. A regression test creates an independent root from a host and changes its language to verify this behavior.
 
 ## On-demand loading in docs-ui
 

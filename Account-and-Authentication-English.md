@@ -19,11 +19,11 @@ The callback is `http://127.0.0.1:<port>/auth/callback`. It has an instance-spec
 
 On Windows, credentials are stored encrypted, and the implementation reflects the signed-in state only after storage succeeds. If encrypted storage fails, it reports an error rather than falling back to plaintext storage. To avoid races between local credentials and logout state, stale asynchronous update responses are prevented from restoring the state.
 
-The normal R11 product build verified production email authentication, encrypted storage, restoration of the account display after restart in a dedicated profile, normal logout, and the unauthenticated state after logout. Observed ACLs for two authentication files and SQLite-related files were limited to the current user, SYSTEM, and Administrators. This was not a verification of NTFS effective access covering all users and groups.
+The v0.81.7-ja.3 release notes record production email authentication, encrypted storage, account restoration after restart, ordinary logout and the signed-out state in an earlier ordinary product build. The final distribution reuses those observations after checking that authentication code is unchanged. This is distinct from repeating sign-in with the final distribution itself.
 
 Removing local information during logout is different from invalidating service-side sessions, covering every token-refresh path, or deleting an account. Service-side invalidation is not guaranteed. Google authentication and some Stytch recovery paths are unverified.
 
-The final R12 distribution build has unchanged authentication code from R11, but this is not a result from rerunning production authentication. See [Testing and Verification](Testing-and-Verification-English).
+Observed permissions on credential and SQLite-related files do not establish effective NTFS access for every user and group. See the [published release notes](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.81.7-ja.3/RELEASE_NOTES_v0.81.7-ja.3.md) and [Testing and Verification](Testing-and-Verification-English) for the scope.
 
 ## Relationship with the official edition
 
