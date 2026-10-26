@@ -2,6 +2,10 @@
 
 # Account and Authentication
 
+## v0.82.3-ja.1
+
+Authentication, NSIS installation, upgrade and removal were not repeated on the v0.82.3-ja.1 Windows build. The product changes did not alter authentication or installer inputs, but that is not a substitute for runtime checks. Authentication results from earlier products apply only to those versions. Google sign-in, special recovery, server-side session revocation and effective NTFS access by another user also remain unverified. The procedures and storage policies below describe the implementation.
+
 ## v0.82.1-ja.1
 
 Production email sign-in was checked in the ordinary Windows product build, including a same-PC localhost callback, encrypted storage, authenticated restart, ordinary sign-out and a signed-out restart. Contract tests cover nonce mismatch and replay rejection; live account callbacks were not modified or replayed. Google sign-in, special recovery paths, server-side session revocation and effective NTFS access from other accounts remain unverified.
@@ -23,7 +27,7 @@ The callback is `http://127.0.0.1:<port>/auth/callback`. It has an instance-spec
 
 On Windows, credentials are stored encrypted, and the implementation reflects the signed-in state only after storage succeeds. If encrypted storage fails, it reports an error rather than falling back to plaintext storage. To avoid races between local credentials and logout state, stale asynchronous update responses are prevented from restoring the state.
 
-Live authentication was checked in the ordinary product build. Applying those observations to rebuilt distributions requires matching EXE, ASAR and Worker contents. Earlier versions retain their own verification scope in their release notes.
+Live authentication was checked for v0.82.1-ja.1, but has not been repeated for v0.82.3-ja.1. Earlier versions retain their own verification scope in their release notes.
 
 Removing local information during logout is different from invalidating service-side sessions, covering every token-refresh path, or deleting an account. Service-side invalidation is not guaranteed. Google authentication and some Stytch recovery paths are unverified.
 

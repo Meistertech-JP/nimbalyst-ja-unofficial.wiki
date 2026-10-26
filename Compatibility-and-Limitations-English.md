@@ -2,6 +2,16 @@
 
 # Compatibility and Limitations
 
+## v0.82.3-ja.1
+
+This unsigned Windows x64 edition is based on upstream v0.82.3 commit `84dcc00f3cd0abbb36eafc6bfad9389f960076db`. Each language contains 27 namespaces and 14,795 keys. The 672 dynamic candidates, 412 unresolved scopes and 378 JSX English candidates are not defect counts and do not establish complete runtime coverage.
+
+The ordinary product displayed English in Settings, menus, Project Manager and Workspace, and retained English after restart. With the display-language setting set to System, Japanese appeared in the Renderer and native menus and remained after normal Ctrl+Q shutdown and restart. Persistence of an explicit `ja` value has not been checked. The changed auxiliary-error warning passed English and Japanese DOM tests but has not been observed in the ordinary product. Authentication, NSIS installation, upgrade and removal were not exercised on this build; related source inputs were unchanged, which is not a substitute for runtime checks. Google sign-in, special recovery, server revocation, upgrading an authenticated older profile, effective access by another Windows user, external screen readers, all DPI configurations and complete WSL coverage remain unverified.
+
+Legacy-encryption team recovery requires the updated sync server and compatible editing clients. Existing mocks, DOM, unit and integration tests were evaluated; real-organization form display, recovery initiation, server state transitions, independent-client readback, production team-data integrity and resumed synchronization remain unverified. No real or dummy organization was created or registered, and no production recovery was performed for verification.
+
+An earlier Codex request succeeded while its automatic session-metadata reminder reported a provider capacity error. Regression tests identified and fixed auxiliary-error propagation and RPC subscription cleanup. The tests preserve the main response/completion path and verify the warning in English and Japanese DOM tests; its display in the ordinary product has not been checked. Whether the earlier provider-reported capacity incident used the same path remains unknown, and provider capacity limits themselves are not changed. All seven bundle budgets passed after the fix. Three Windows fixture-creation EPERM failures remain unpassed; rejection behavior that could not run is still unverified. Older results below are historical and apply only to their stated versions.
+
 ## v0.82.1-ja.1
 
 This unsigned stable release targets Windows x64 and is based on upstream v0.82.1 commit `583ae0244dae266667be579733d6c571fd74e037`. Its identifiers, storage paths, manual-update policy and localhost authentication follow the table below.

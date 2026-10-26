@@ -2,11 +2,11 @@
 
 # 日本語化アーキテクチャ
 
-対象は[v0.82.1-ja.1](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1)です。本家v0.82.1の固定コミット `583ae0244dae266667be579733d6c571fd74e037`を基準とします。
+対象は[v0.82.3-ja.1](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.3-ja.1)です。本家v0.82.3の固定コミット `84dcc00f3cd0abbb36eafc6bfad9389f960076db`を基準とします。復旧パネル、Tracker、セッション時刻、入力・添付案内も同じi18nへ接続しています。
 
 ## 共通資源とホストの責務
 
-翻訳資源は`packages/i18n/src/resources/en`と`ja`にあり、27名前空間・英日各14,608キーです。`common`を既定の名前空間、`en`をfallbackとします。`createI18nInstance`はホストごとにi18nextインスタンスを作ります。MainとRendererが同じプロセスのオブジェクトを共有するのではなく、共通の資源・ロケール解決方針を使います。
+翻訳資源は`packages/i18n/src/resources/en`と`ja`にあり、27名前空間・英日各14,795キーです。`common`を既定の名前空間、`en`をfallbackとします。`createI18nInstance`はホストごとにi18nextインスタンスを作ります。MainとRendererが同じプロセスのオブジェクトを共有するのではなく、共通の資源・ロケール解決方針を使います。
 
 `@nimbalyst/i18n/locale`は資源を持たないロケール方針、`/core`は資源付きインスタンス作成、`/react`はReactへの接続を提供します。言語方針だけが必要なコードから資源全体をimportしないことが、初期依存を増やさないための境界になります。
 
@@ -42,5 +42,7 @@ docs-uiの初期容量は修正前92,295 gzip bytesで、上限92,000を295 byte
 ## 静的整合と実行時の差
 
 キー数・補間の一致や静的解決可能な参照の検査は、翻訳資源の構造を検証します。動的キー、外部コンポーネント、既存データ、外部エラーの完全な実行時表示を証明しません。ブランド名やモデルIDは翻訳対象と同一視しません。
+
+静的解析の動的672候補・scope未確定412候補・JSX英語378候補は欠落キー数ではありません。有限Tracker参照42件は英日両資源で解決しています。製品修正後の既存7バンドル容量上限はPASSしています。数値は対象コミットと同じビルド出力を照合して参照してください。
 
 関連資料：[ビルド](Building-from-Source)・[品質検証](Testing-and-Verification)・[本家への追従](Following-Upstream)・[翻訳への参加](Translation-and-Contributing)。

@@ -2,6 +2,14 @@
 
 # Testing and Verification
 
+## v0.82.3-ja.1
+
+Qualification covers the Windows NSIS and portable ZIP rebuilt from product-fix commit `1c1d54a851c340a8f0f9afc304379882a7319fa1`. Both package payloads, ASAR, native ABI, Workers and all 1,913 ZIP files were checked; actual SQLite Worker, ONNX and node-pty loading was observed. In the ordinary product, English Settings, menus, Project Manager and Workspace views were observed and English persisted after restart. With the language setting set to System, Japanese appeared in the Renderer and native menus and remained after Ctrl+Q shutdown and restart. Persistence of an explicit `ja` setting has not been checked. The auxiliary-error warning passed English and Japanese DOM tests but has not been observed in the ordinary product. Authentication and NSIS installation, upgrade and removal were not exercised on this build; earlier product records are historical.
+
+The earlier Linux result below is historical for commit `f0c7b7929f18f57c6efac96f61154cfe442b4c74`. Linux run `40269849525` for the product fix passed: 2,340 test files passed, seven skipped, zero failed (2,347 total); 19,296 tests passed, 30 skipped, zero failed (19,326 total). iOS run `40269849613` passed 528 tests: 522 passed, six skipped, zero failed. The earlier Linux result is kept distinct because it belongs to a different commit.
+
+Organization recovery was assessed using existing mocks, DOM/unit/integration tests and an upstream-diff audit only. No real or dummy organization was created; ordinary-product recovery-form display, server state transitions and independent real-client E2E remain unverified. The updated sync server is required. Regression tests for the earlier observed post-request session-metadata reminder failure now cover Provider/Protocol, Main, parser and UI behavior. Whether the earlier live capacity incident used the same path, and whether the warning appears in the ordinary product, remain unknown. Three Windows fixture EPERM failures remain unpassed and are separate from Linux results. Older results below remain historical.
+
 ## v0.82.1-ja.1
 
 The [release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1) and SHA256SUMS.txt identify source and distributions. Verification covers 38 workspace typechecks, seven initial-load budgets and resource consistency across 27 namespaces with 14,608 keys per language. docs-ui measures 89,138 of its 92,000 gzip-byte limit.

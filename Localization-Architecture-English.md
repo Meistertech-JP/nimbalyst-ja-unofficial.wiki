@@ -2,11 +2,11 @@
 
 # Localization Architecture
 
-This page describes [v0.82.1-ja.1](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.1-ja.1), based on fixed upstream v0.82.1 commit `583ae0244dae266667be579733d6c571fd74e037`.
+This page describes [v0.82.3-ja.1](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.3-ja.1), based on fixed upstream v0.82.3 commit `84dcc00f3cd0abbb36eafc6bfad9389f960076db`. Recovery panels, Tracker, session times and input/attachment guidance use the same i18n structure.
 
 ## Shared resources and host responsibilities
 
-Translation resources are in `packages/i18n/src/resources/en` and `ja`, with 27 namespaces and 14,608 keys in each language. `common` is the default namespace and `en` is the fallback language. `createI18nInstance` creates an i18next instance for each host. Main and Renderer do not share the same in-process object; they use shared resources and locale-resolution policies.
+Translation resources are in `packages/i18n/src/resources/en` and `ja`, with 27 namespaces and 14,795 keys in each language. `common` is the default namespace and `en` is the fallback language. `createI18nInstance` creates an i18next instance for each host. Main and Renderer do not share the same in-process object; they use shared resources and locale-resolution policies.
 
 `@nimbalyst/i18n/locale` provides locale policy without resources, `/core` creates instances with resources, and `/react` connects them to React. Code that only needs language policy should not import the full resource set. This boundary prevents unnecessary initial dependencies.
 
@@ -42,5 +42,7 @@ The final size is 89,138 gzip bytes, a reduction of 3,157 bytes. This differs fr
 ## Static consistency versus runtime behavior
 
 Key counts, interpolation parity, and checks for statically resolvable references validate the structure of translation resources. They do not prove complete runtime coverage of dynamic keys, external components, existing data, or external errors. Brand names and model IDs are not treated as translation targets by default.
+
+The 672 dynamic candidates, 412 unresolved scopes and 378 JSX English candidates are not missing-key counts. All 42 finite Tracker references resolve in both languages. The seven existing bundle budgets passed after the product fix. Consult measurements for the same source commit and build output for exact sizes.
 
 Related pages: [Building from Source](Building-from-Source-English), [Testing and Verification](Testing-and-Verification-English), [Following Upstream](Following-Upstream-English), and [Translation and Contributing](Translation-and-Contributing-English).

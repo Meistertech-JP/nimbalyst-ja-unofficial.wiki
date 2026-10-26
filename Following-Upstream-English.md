@@ -2,7 +2,7 @@
 
 # Following Upstream Nimbalyst
 
-v0.82.1-ja.1 is based on fixed upstream v0.82.1 commit [`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037). The preceding v0.81.7-ja.3 used `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`. The fork does not automatically track the latest upstream main.
+v0.82.3-ja.1 is based on fixed upstream v0.82.3 commit [`84dcc00f3cd0abbb36eafc6bfad9389f960076db`](https://github.com/nimbalyst/nimbalyst/commit/84dcc00f3cd0abbb36eafc6bfad9389f960076db). The previous v0.82.1-ja.1 baseline was `583ae0244dae266667be579733d6c571fd74e037`. Integration preserved both histories and incorporated 17 commits affecting 144 files. The fork does not automatically track the latest upstream main.
 
 ## Establishing a fixed starting point
 

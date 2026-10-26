@@ -4,6 +4,12 @@
 
 公開版の配布物と対象ソースは、各Releaseとタグで確認できます。
 
+## v0.82.3-ja.1
+
+本家v0.82.3の固定コミット `84dcc00f3cd0abbb36eafc6bfad9389f960076db` までの17コミット・144ファイルを統合しました。旧暗号化チーム復旧、SQLite0055の復旧リビジョン、Codexの変更帰属、CPUプロファイル保持制限、Wiki・Transcriptの変更を含みます。組織復旧の実サービス検証は行っておらず、更新済み同期サーバーが必要です。
+
+翻訳資源は英日各14,608キーから14,795キーとなり、復旧・Tracker・時刻・添付案内・アクセシビリティ表示を追加しました。Windows画像コピーでは、カスタムschemeを一度に登録する修正を行いました。製品修正後のLinuxはTest Files 2,340 PASS・7 SKIP・0 FAIL、Tests 19,296 PASS・30 SKIP・0 FAILで成功しました。iOSは528件実行・522 PASS・6 SKIP・0 FAILで成功しました。未署名Windows x64 NSIS・ポータブルZIPを製品修正から再生成し、ASAR・ABI・Worker・ZIP全1,913ファイルを照合しました。通常製品の英語Settings・メニュー・Project Manager・Workspace表示と、英語選択後の再起動保持を確認しました。表示言語をSystemにした場合の日本語Renderer・ネイティブメニュー、Ctrl+Qによる正常終了と再起動後の日本語保持も確認しました。明示的な`ja`設定値の保持、認証、およびNSIS導入・更新・削除は未確認です。補助エラー警告は日英DOM試験で確認しましたが、通常製品画面では未確認です。
+
 ## v0.81.7-ja.1
 
 [ソース限定Prerelease](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.1)として公開しました。デスクトップUIの日本語表示、表示言語設定、公式版と異なるWindows識別子、公式更新の無効化、localhost認証を含みます。Windowsバイナリは提供していません。

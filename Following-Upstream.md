@@ -2,7 +2,7 @@
 
 # 本家Nimbalystへの追従
 
-v0.82.1-ja.1は本家v0.82.1の固定コミット[`583ae0244dae266667be579733d6c571fd74e037`](https://github.com/nimbalyst/nimbalyst/commit/583ae0244dae266667be579733d6c571fd74e037)を基準とします。以前のv0.81.7-ja.3の基準は`e14ddf383a8dbb40e511fc2c2ea50273d08e3579`でした。本家の最新mainを常に取り込む構成ではありません。
+v0.82.3-ja.1は本家v0.82.3の固定コミット[`84dcc00f3cd0abbb36eafc6bfad9389f960076db`](https://github.com/nimbalyst/nimbalyst/commit/84dcc00f3cd0abbb36eafc6bfad9389f960076db)を基準とします。前版v0.82.1-ja.1の基準は `583ae0244dae266667be579733d6c571fd74e037` です。両履歴を保持して17コミット・144ファイルを統合しました。本家の最新mainを常に取り込む構成ではありません。
 
 ## 作業の基準を固定する
 
