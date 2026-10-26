@@ -36,6 +36,6 @@ Classify display strings in new UI and prefer existing keys. Add new keys in bot
 
 Verify related unit tests, resource consistency, missing references, sizes for all 7 entries, Windows packages, language switching, and persistence after restart. If authentication or startup paths change, add runtime checks appropriate to the impact. Compare new failures against the fixed upstream baseline rather than automatically grouping them with the four old Windows fixture failures.
 
-Generate a source-candidate ZIP from the final commit and verify every file's hash, the file population, and restoration. Preserve distributions together with their corresponding commits. Development-branch verification and publication of a stable release are separate decisions.
+Generate a source-candidate ZIP from the final commit and verify every file's hash, the archive file inventory, and restored contents. Preserve distributions together with their corresponding commits. Development-branch verification and publication of a stable release are separate decisions.
 
 [Verification results](Testing-and-Verification-English) distinguish the published tag from development commits. See also [Localization Architecture](Localization-Architecture-English), [Building from Source](Building-from-Source-English), and [Translation and Contributing](Translation-and-Contributing-English).

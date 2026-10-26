@@ -4,6 +4,8 @@
 
 These instructions apply to the source and scripts at v0.82.3-ja.1. Check `package.json` and the lockfile again for later upstream-following versions. The published npm CLI does not necessarily include every feature of this fork.
 
+Use the `v0.82.3-ja.1` tag for the source corresponding to the published Windows assets. `main` is the development head with documentation, publication-check and bundled-guide corrections; it is not guaranteed to match every file in those assets. A new Windows package incorporating these corrections is not yet available.
+
 ## Obtaining the source and dependencies
 
 Use Node.js 24 or later and pnpm 12 or later. `packageManager` specifies `pnpm@12.9.1`, and Electron is 43.7.0. Rebuilding native Windows dependencies may require build tools appropriate for those dependencies.
@@ -34,15 +36,17 @@ The first command checks workspace types, the second runs the i18n package tests
 ## Electron and Windows packages
 
 ```powershell
-corepack pnpm --dir packages/electron run build:win
+$env:ALLOW_UNSIGNED_WINDOWS_BUILD = 'true'
+$env:CSC_IDENTITY_AUTO_DISCOVERY = 'false'
+corepack pnpm --dir packages/electron run build:win --publish never
 ```
 
 `build:win` builds Electron, Worker, Sandbox, and extensions, checks update settings and additional resources, and generates a Windows x64 NSIS installer. Output normally goes to `packages/electron/release`. Electron Main, Renderer, and Worker follow different execution paths. A successful Main build alone does not guarantee that the SQLite Worker works.
 
-To generate a ZIP in addition to NSIS, specify both targets using the same Electron Builder configuration after the build and checks above have completed.
+To generate a ZIP in addition to NSIS, use the completed `release/win-unpacked` directory from the build and checks above so that both formats contain the same payload.
 
 ```powershell
-corepack pnpm --dir packages/electron exec electron-builder --win nsis zip --x64
+corepack pnpm --dir packages/electron exec electron-builder --prepackaged release/win-unpacked --win zip --x64 --publish never
 ```
 
 `build:unpack` generates an unpacked application for verification. Do not distribute the unpacked EXE alone. A complete distribution, including `resources` and DLLs, is required.
@@ -51,7 +55,7 @@ A local build without signing credentials is unsigned. To explicitly allow an un
 
 ## Checks before distribution
 
-Check the ASAR file population, payload and integrity block, every file in the unpacked application and ZIP, and Worker placement. Native modules such as SQLite must match Electron's ABI. Verification for v0.82.3-ja.1 used Electron 43.7.0 and ABI 148. Loading a module under the system Node.js alone does not establish Electron compatibility.
+Check the ASAR file inventory, contents and integrity block, every file in the unpacked application and ZIP, and Worker placement. Native modules such as SQLite must match Electron's ABI. Verification for v0.82.3-ja.1 used Electron 43.7.0 and ABI 148. Loading a module under the system Node.js alone does not establish Electron compatibility.
 
 Check PE product names, versions and identifiers, the absence of an official update feed, and the LICENSE and third-party notices in `resources/legal`. Record the difference between the product-code commit and the publication-documentation commit, hashes and restoration results for every source ZIP file, and distribution SHA-256 values.
 

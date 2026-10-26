@@ -42,10 +42,10 @@ Google authentication, some Stytch recovery paths, service-side session invalida
 
 ## Translation and platforms
 
-Matching 14,608 keys per language across 27 namespaces does not prove complete translation on every screen. The 653 dynamic candidates and 382 unresolved scopes are not missing-key or defect counts.
+For v0.82.1-ja.1, matching 14,608 keys per language across 27 namespaces does not prove complete translation on every screen. That version's 653 dynamic candidates and 382 unresolved scopes are not missing-key or defect counts. Counts and verification limits for v0.82.3-ja.1 appear at the beginning of this article.
 
 English may remain in user documents, external-service responses, technical identifiers, existing notifications, and older collaboration data. The disabled administrator-installation option in NSIS has an English note. Complete display verification covering unvisited screens, tooltips, accessibility labels, and Browser/Embed hosts has not been performed.
 
 macOS, Linux, Android, and iOS distributions and behavior on actual devices are outside the verification scope of this Windows release. Successful GitHub Actions builds and behavior on actual devices are distinct results.
 
-The four Windows environment-dependent tests and post-publication CI failures are recorded in [Testing and Verification](Testing-and-Verification-English). See [Troubleshooting](Troubleshooting-English) for handling problems and [Windows Installation](Windows-Installation-English) for distribution signing and verification.
+The four historical Windows environment-dependent tests and post-publication CI failures are distinguished from the three unpassed tests for v0.82.3-ja.1 in [Testing and Verification](Testing-and-Verification-English). See [Troubleshooting](Troubleshooting-English) for handling problems and [Windows Installation](Windows-Installation-English) for distribution signing and verification.

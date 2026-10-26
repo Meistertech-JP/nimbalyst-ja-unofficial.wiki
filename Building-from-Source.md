@@ -4,6 +4,8 @@
 
 この手順はv0.82.3-ja.1のソースとスクリプトを対象とします。追従後の版ではpackage.jsonとlockfileを再確認してください。公開済みnpm CLIが、このフォークの全機能を含むことを意味しません。
 
+公開済みWindows配布物に対応するソースはタグ `v0.82.3-ja.1` です。`main` は文書・公開検査と同梱ガイドの是正を含む開発先頭であり、既存配布物との全ファイル一致は保証しません。これらの是正を含む新版Windowsパッケージは未提供です。
+
 ## 取得と依存関係
 
 Node.js 24以降、pnpm 12以降を使用します。`packageManager`は`pnpm@12.9.1`、Electronは43.7.0です。Windowsのネイティブ依存の再ビルドには、その依存に対応するビルドツールが必要になる場合があります。
@@ -34,15 +36,17 @@ corepack pnpm run test:prepush-gate
 ## ElectronとWindowsパッケージ
 
 ```powershell
-corepack pnpm --dir packages/electron run build:win
+$env:ALLOW_UNSIGNED_WINDOWS_BUILD = 'true'
+$env:CSC_IDENTITY_AUTO_DISCOVERY = 'false'
+corepack pnpm --dir packages/electron run build:win --publish never
 ```
 
 `build:win`はElectron、Worker、Sandbox、拡張機能をビルドし、更新設定と追加リソースを検査してWindows x64のNSISを生成します。通常の出力は`packages/electron/release`です。Electron MainとRenderer、Workerは異なる実行経路です。Mainだけが成功してもSQLite Workerの動作は保証されません。
 
-NSISに加えてZIPを生成する場合は、上記ビルドと検査が終わった状態から同じElectron Builder設定で両targetを指定します。
+NSISに加えてZIPを生成する場合は、上記ビルドと検査で生成した `release/win-unpacked` を入力にして、同じペイロードをZIPへ収録します。
 
 ```powershell
-corepack pnpm --dir packages/electron exec electron-builder --win nsis zip --x64
+corepack pnpm --dir packages/electron exec electron-builder --prepackaged release/win-unpacked --win zip --x64 --publish never
 ```
 
 `build:unpack`は検査用の展開済みアプリを生成します。unpacked EXE単体は配布しません。`resources`とDLLを含む完全な配布物が必要です。
@@ -51,7 +55,7 @@ corepack pnpm --dir packages/electron exec electron-builder --win nsis zip --x64
 
 ## 配布前の検査
 
-ASARのファイル人口・payloadとintegrity block、展開版とZIPの全ファイル、Workerの配置を確認します。SQLiteなどのNativeモジュールはElectronのABIに対応している必要があります。v0.82.3-ja.1の検査対象はElectron 43.7.0・ABI 148でした。システムNodeで読み込めた結果だけでElectronの互換性を判定しません。
+ASARの収録ファイル一覧・内容・整合性ブロック、展開版とZIPの全ファイル、Workerの配置を確認します。SQLiteなどのNativeモジュールはElectronのABIに対応している必要があります。v0.82.3-ja.1の検査対象はElectron 43.7.0・ABI 148でした。システムNodeで読み込めた結果だけでElectronの互換性を判定しません。
 
 PEの製品名・版・識別子、公式更新feedの不在、`resources/legal`のLICENSEと第三者通知を確認します。製品コードコミットと公開用文書コミットの差分、ソースZIPの全ファイルハッシュと復元結果、配布物SHA-256を記録します。
 
