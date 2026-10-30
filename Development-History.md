@@ -4,6 +4,12 @@
 
 公開版の配布物と対象ソースは、各Releaseとタグで確認できます。
 
+## v0.82.4-ja.1
+
+[Windows x64正式版](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.4-ja.1)は、本家v0.82.4の固定コミット `031a6e6de0b7817bbdcd16e6e5e758e45dfdcdc7` を基準とします。ファイル操作、長文検索、Transcript画像、AIセッションの質問処理、Tracker・共有ページの変更を取り込み、日本語表示を追加しました。英日各27名前空間・15,254キーで、日本語・英語・Systemの設定、独自Windows識別子、設定分離、手動更新とlocalhost認証を維持しています。
+
+39ワークスペースの型検査と全7容量検査が成功しました。固定ソースのLinux候補はTest Files 2,374 PASS・0 FAIL・7 SKIP、Tests 19,585 PASS・0 FAIL・30 SKIPです。比較用の未変更本家は復旧画面の試験1件が失敗し、候補側では同じ試験が成功しています。比較workflow全体のFAILUREと候補jobのSUCCESSを区別します。未署名Windows NSIS・ポータブルZIP、対応ソースZIPとチェックサムを提供します。実機検証とNOT RUNの範囲は[テストと品質検証](Testing-and-Verification)を参照してください。
+
 ## v0.82.3-ja.2
 
 [Windows x64正式版](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.3-ja.2)では、公開前の作業資料を配布ソースから除外し、利用者・開発者向け文書と同梱ガイド16件を訂正しました。是正済みのソースから未署名NSISとポータブルZIPを新規生成しています。本家の固定基準と既存製品機能は変更していません。公開対象の自動検査を追加し、内部資料と製品ソース・技術文書を区別します。
@@ -31,7 +37,6 @@ About・設定・チュートリアル・認証通知などの日本語表示、
 ## v0.81.7-ja.2
 
 [次のソース限定Prerelease](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.81.7-ja.2)では、固定upstream `e14ddf383a8dbb40e511fc2c2ea50273d08e3579`までの変更を統合しました。ローカルWikiの静的出力と言語指定、バックアップ衝突時の保護などを含みます。
-
 
 ## v0.81.7-ja.1
 
