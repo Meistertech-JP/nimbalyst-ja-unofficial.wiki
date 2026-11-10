@@ -2,6 +2,10 @@
 
 # Compatibility and Limitations
 
+## v0.82.8-ja.1
+
+This unsigned Windows x64 edition is based on fixed upstream v0.82.8 commit `ab9da8f121e4e6fddebc523ced671863e8892ff6`. Real voice-input behavior and recognition API use, as well as live collaboration-server and organization connections, remain unverified. The UI displayed 5,000 search results, but the large-Markdown CPU issue is not considered resolved. A same-condition comparison for Local Wiki context under load is incomplete. See the [known limitations](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/blob/v0.82.8-ja.1/docs/KNOWN_LIMITATIONS_v0.82.8-ja.1.md#english).
+
 ## v0.82.7-ja.1
 
 The [v0.82.7-ja.1 release](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.82.7-ja.1) is an unsigned, unofficial Windows x64 edition based on fixed upstream v0.82.7 commit [`826adb4f93dbe86db35b76ce2502a3a33abe0489`](https://github.com/nimbalyst/nimbalyst/commit/826adb4f93dbe86db35b76ce2502a3a33abe0489). It is not an official Nimbalyst, Inc. product and is not endorsed or supported by the company. The quality decision is **GO WITH KNOWN LIMITATIONS**. This does not mean that the Windows full suite passed, every execution path was verified, or the retained PTY resources were fundamentally fixed. Updates are manual through this repository's Releases.
