@@ -2,6 +2,27 @@
 
 # Testing and Verification
 
+## v0.84.0-ja.1
+
+Upstream v0.84.0 is a GitHub prerelease. This unofficial edition is distributed as a regular GitHub Release and Latest; this is not upstream certification or a stability guarantee. `v0.84.0-ja.1` still contains a SemVer prerelease identifier; GitHub classification does not change that meaning.
+
+Published source corresponds to the [release tag](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/tree/v0.84.0-ja.1). The [Release body](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/releases/tag/v0.84.0-ja.1) records normal CI, Android and iOS Run IDs/results for the finalized documentation commit and final asset SHA-256 values. Distinguish that final-source CI from the product-verification baseline 29 below.
+
+The product-verification baseline is `29fdcc216f354cd1031dc9ef36672a5399bd6775` (product input `a7f82db90`, differing by one unit-test file). The Windows full Vitest run completed with 20,182 PASS / 108 FAIL / 37 SKIP and exit 1. All 108 remain unresolved. R22 has failures with the same path and test name for 99 cases, but names do not establish identical causes or harmlessness; neither all-new major regressions nor all-environment-only failures are established. All 39 workspace typechecks and seven existing size limits passed. Linux’s 20,296 PASS / 0 FAIL / 31 SKIP, Android Build SUCCESS (signed job skipped) and iOS 522 PASS / 0 FAIL / 6 SKIP are separate from Windows full-suite success.
+
+Fixed CI evidence for product baseline 29: [Linux43708311391](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/43708311391), [Android43708311340](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/43708311340), [iOS43708311334](https://github.com/Meistertech-JP/nimbalyst-ja-unofficial/actions/runs/43708311334). These are not Run IDs for the later documentation commit.
+
+Startup, Japanese/English switching, normal shutdown and language retention after restart were observed with final Windows 07d win-unpacked, fully extracted Portable and NSIS products. Fresh NSIS installation and NSIS/Portable upgrades from v0.82.8-ja.1 retained settings, synthetic-document hashes and displayed Tracker data in dedicated environments. This does not guarantee migration of every real profile or database field. Normal NSIS uninstallation retained dedicated user data; Start Menu registration checks were limited to the isolated environment. Downgrades are unverified.
+
+Production email sign-in, encrypted credential-file creation, normal shutdown and restoration after restart, normal sign-out, credential-file removal and unauthenticated state after another restart were observed with the regular final Windows 07d win-unpacked product and a dedicated profile. New sign-in with the dedicated NSIS profile or a separate Portable profile, Google sign-in, service-side session revocation and special recovery remain unverified. These are Electron account observations, separate from Node credential-file tests.
+
+Shared resources contain 27 namespaces and 15,557 keys per language, with zero key or interpolation differences. One single-space value is an intentional shared formatting separator. The 489 dynamic-call candidates and 211 unresolved namespace scopes are not counts of missing translations or defects. This is not complete UI, dynamic-path or accessibility coverage; some dictation buttons still have English labels. User documents, AI answers and external responses are not automatically translated.
+
+Final Windows artifacts reuse regular 07d (product input a7) after checking unchanged inputs. NSIS: 484,693,329 bytes/SHA-256 `1df7a78d12e4ed1ba3cf17d85b22be2201a25bc5bf9922b2ced9d49dae3e9c66`; Portable: 628,480,194 bytes/SHA-256 `2501d5337704bf5fb78a6eeada7860127627d4d69aec828223f6084b50ed4cb5`. All 1,915 Portable files/CRC, ASAR, workers, native ABI, SQLite, PTY, ripgrep and LICENSE/NOTICE were checked. The final Source ZIP is separately generated from the finalized publication tag and checked against Git blobs/modes/paths/CRC and physical restoration. This is not a Windows rebuild from the documentation commit.
+
+High CPU use with long Markdown remains unresolved. Wiki context under load, general resolution of Windows terminal resource retention, all dynamic translations, DPI settings and external screen readers are not comprehensively verified. Windows symlink fixture EPERM leaves rejection behavior untested on that host. Real microphones, speech-recognition APIs, live sync/collaboration servers, real organizations and old/new server interoperability are unverified. Wiki publishing and team permissions require a compatible server. Unverified areas are not equivalent to confirmed defects or vulnerabilities.
+
+
 ## v0.82.8-ja.1
 
 The fixed target is upstream release tag v0.82.8 at commit [`ab9da8f121e4e6fddebc523ced671863e8892ff6`](https://github.com/nimbalyst/nimbalyst/commit/ab9da8f121e4e6fddebc523ced671863e8892ff6). The Windows edition is unsigned.
